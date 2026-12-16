@@ -62,7 +62,7 @@ mit gleichem Namen ersetzen:
 - `apres-ski-party-2027-flyer.jpg` – volle Auflösung (Grossansicht und Download)
 - `apres-ski-party-2027-flyer-800.jpg` – gleiche Datei, auf 800 px Breite verkleinert
 
-Hat der neue Flyer ein anderes Seitenverhältnis als 1414 × 2000, in
+Hat der neue Flyer ein anderes Seitenverhältnis als 1131 × 1600, in
 `index.html` beim Flyer-Bild die Angaben `width`/`height` sowie in
 `css/style.css` bei `.flyer-open img` das `aspect-ratio` anpassen.
 
