@@ -402,7 +402,7 @@ h2.section-title,.section-title{
 }
 .flyer-open:hover{transform:rotate(0) scale(1.015);
   box-shadow:0 0 0 1px rgba(255,170,221,.45),0 26px 60px rgba(0,0,0,.6),0 0 90px rgba(255,46,147,.4)}
-.flyer-open img{display:block;width:100%;height:auto;aspect-ratio:1131/1600}
+.flyer-open img{display:block;width:100%;height:auto;aspect-ratio:1414/2000}
 .flyer-figure figcaption{
   margin-top:16px;text-align:center;font-family:var(--font-cond);font-size:14px;font-weight:600;
   letter-spacing:.14em;text-transform:uppercase;color:var(--muted)

@@ -62,7 +62,7 @@ mit gleichem Namen ersetzen:
 - `apres-ski-party-2027-flyer.jpg` – volle Auflösung (Grossansicht und Download)
 - `apres-ski-party-2027-flyer-800.jpg` – gleiche Datei, auf 800 px Breite verkleinert
 
-Hat der neue Flyer ein anderes Seitenverhältnis als 1131 × 1600, in
+Hat der neue Flyer ein anderes Seitenverhältnis als 1414 × 2000, in
 `index.html` beim Flyer-Bild die Angaben `width`/`height` sowie in
 `css/style.css` bei `.flyer-open img` das `aspect-ratio` anpassen.
 
@@ -134,7 +134,7 @@ GitHub die Dateien unverändert ausliefert.
   zu 24 Stunden dauern).
 - **Updates:** Änderungen committen und pushen – nach ca. 1 Minute sind sie live.
 - **Browser-Cache:** CSS und JavaScript sind mit einer Versionsnummer
-  eingebunden (`css/style.css?v=20261105`). Nach Änderungen an `style.css` oder
+  eingebunden (`css/style.css?v=20261216`). Nach Änderungen an `style.css` oder
   `main.js` diese Nummer in allen vier HTML-Dateien erhöhen (z. B. auf das
   aktuelle Datum), sonst sehen Besucher:innen bis zu 10 Minuten lang die alte
   Version.
